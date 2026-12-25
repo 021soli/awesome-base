@@ -97,6 +97,7 @@ If MetaMask or another wallet shows a "phishing" or "wallet-draining" warning fo
 - [Bridge to Base](https://docs.base.org/base-chain/network-information/ecosystem-bridges): bridges and aggregators for ETH, stablecoins and tokens.
 - [Standard bridges](https://docs.base.org/specifications/base-protocol/bridging/standard-bridges): the L1-L2 bridge contracts.
 - [Deposits](https://docs.base.org/specifications/base-protocol/bridging/deposits) and [withdrawals](https://docs.base.org/specifications/base-protocol/bridging/withdrawals): how each flow works and how long it takes.
+- [Bitpont Bridge](https://www.bitpont.com/bridge/ethereum/usdc/base/usdc/): compare fees and minimum output for USDC transfers from Ethereum to Base.
 - [BaseScan](https://basescan.org) and [Base Sepolia BaseScan](https://sepolia.basescan.org): block explorers.
 
 ## Using AI assistants with Base
